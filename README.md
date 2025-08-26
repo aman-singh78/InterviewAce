@@ -168,7 +168,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you have any questions or feedback, feel free to reach out:
 
-- **GitHub**: [@Pawandasila](https://github.com/aman-singh78/InterviewAce)
+- **GitHub**: [@aman-singh78](https://github.com/aman-singh78/InterviewAce)
 - **Live Demo**: [InterviewAce Live](https://ai-interview-liart-five.vercel.app/)
 
 ---
