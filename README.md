@@ -1,7 +1,8 @@
 <div align="center">
 
 # 🤖 InterviewAce
-### *AI-Powered Career Preparation*
+
+### _AI-Powered Career Preparation_
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=AI+Interview+Simulator;Real-time+Feedback;Personalized+Coaching;NLP+Powered" alt="Typing SVG" />
 
@@ -27,7 +28,7 @@
 <div align="center">
 
 [![🚀 Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Try_Now-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-interview-liart-five.vercel.app/)
-[![💻 GitHub](https://img.shields.io/badge/💻_GitHub-View_Code-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pawandasila/ai-interview)
+[![💻 GitHub](https://img.shields.io/badge/💻_GitHub-View_Code-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aman-singh78/InterviewAce)
 
 </div>
 
@@ -97,7 +98,7 @@ Follow these steps to set up and run the project locally.
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/Pawandasila/ai-interview.git
+    git clone https://github.com/aman-singh78/InterviewAce.git
     cd ai-interview
     ```
 
@@ -133,7 +134,7 @@ Follow these steps to set up and run the project locally.
 
     ```bash
     # Start backend (adjust command based on your backend setup)
-    python app.py 
+    python app.py
     ```
 
     ```bash
@@ -167,11 +168,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you have any questions or feedback, feel free to reach out:
 
--   **GitHub**: [@Pawandasila](https://github.com/Pawandasila)
--   **Live Demo**: [InterviewAce Live](https://ai-interview-liart-five.vercel.app/)
+- **GitHub**: [@Pawandasila](https://github.com/aman-singh78/InterviewAce)
+- **Live Demo**: [InterviewAce Live](https://ai-interview-liart-five.vercel.app/)
 
 ---
 
 <div align="center">
-Built with ❤️ by Pawan Dasila for the developer community.
+Built with ❤️ by Aman Thapa for the developer community.
 </div>
